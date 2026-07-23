@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  color-scheme: dark;
+  --bg: #090909;
+  --surface: #111111;
+  --surface-raised: #171717;
+  --text: #f3f2ec;
+  --muted: #999994;
+  --line: rgba(255, 255, 255, 0.14);
+  --soft-line: rgba(255, 255, 255, 0.07);
+  --accent: #c7ff3d;
+  --accent-ink: #101500;
+  --pointer-x: 50vw;
+  --pointer-y: 50vh;
+  --sans: 'Inter', Arial, sans-serif;
+  --mono: 'DM Mono', 'Courier New', monospace;
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f2f1eb;
+  --surface: #e8e7e0;
+  --surface-raised: #fbfaf5;
+  --text: #11110f;
+  --muted: #6d6c66;
+  --line: rgba(0, 0, 0, 0.17);
+  --soft-line: rgba(0, 0, 0, 0.08);
+  --accent: #2f5d00;
+  --accent-ink: #f3f9e9;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; min-width: 320px; background: var(--bg); color: var(--text); transition: background-color .5s ease, color .5s ease; }
+body, button, input, textarea { font-family: var(--sans); }
+a { color: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
